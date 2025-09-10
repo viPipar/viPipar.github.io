@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index-style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navbar -->
+     <header>
+        <div class="navbar">
+         <img id="logo" src="/assets/PIPILPIXEL.png">
+         <nav>
+            <a href="#profile">Profile</a>
+            <a href="#experience">Experience</a>
+            <a href="#little-work">Little Work</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+         </nav>
+        </div>
+     </header>
+    <!-- Profile-->
+     <div id="profile-photo">
+         <img src="">
+     </div>
+     <div id="profile-card" id="profile">
+         <h3 id="profile-title">Profile</h3>
+         <p>Hi, my name is <strong>Ahmad Rafif Ilmany</strong> also called
+            <span id="nickname" class="typewriter"></span>
+            <br>
+            M0403241090 (Computer Science Student)
+         </p>
+      </div>
+
+
+    <!-- Experience -->
+         <!-- Flexbox Grid untuk Experience -->
+         <div id="experience-grid">
+            <h3 id="experience-title">Experience</h3>
+            <!-- Card 1 -->
+             <div class="exp-card" id="experience">
+                  <img src="/exp-gallery/exp-1.jpg" alt="Experience 1">
+                  <div class="exp-desc">
+                     <h3>IEEE Student Branch IPB 2025</h3>
+                     <p>Contribute at Education Division - Subdivision Project</p>
+                  </div>
+             </div>
+
+             <!-- Card 2 -->
+             <div class="exp-card">
+                  <img src="/exp-gallery/exp-2.jpg" alt="Experience 2">
+                  <div class="exp-desc">
+                     <h3>IT Today 2025</h3>
+                     <p>Contribute at Event Organizer</p>
+                  </div>
+             </div>
+
+             <img src="exp-gallery/MC_Sleep.gif" alt="Little decor" id="exp-decor">
+         </div>
+   
+      
+    <!-- Little Work-->
+     <h3 id="work-title">Little Work</h3>
+         <div class="work-container" id="work">
+            <!-- Card 1 -->
+             <div class="work-card" id="little-work">
+               <img src="work-gallery/work-1.png" alt="Work 1">
+                  <div class="work-desc">
+                     <h3>Game Development</h3>
+                     <p>Make Game with Godot Engine</p>
+                  </div>
+             </div>
+         
+
+            <!-- Card 2 -->
+            <div class="work-card">
+               <img src="work-gallery/work-2.png" alt="Work 2">
+                  <div class="work-desc">
+                     <h3>Pixel Character Design</h3>
+                     <p>Create a Character in Pixel Scale</p>
+                  </div>
+            </div>
+
+            <!-- Card 3 -->
+             <div class="work-card">
+               <img src="work-gallery/work-3.png" alt="Work 3">
+                  <div class="work-desc">
+                     <h3>Merch Design</h3>
+                     <p>Create Visual Design for Functional Object</p>
+                  </div>
+             </div>
+
+            <!-- Card 4 -->
+             <div class="work-card">
+               <img src="work-gallery/work-4.png" alt="Work 4">
+                  <div class="work-desc">
+                     <h3>Logo Design</h3>
+                     <p>Design an Abstact-style Logo for Branding Use</p>
+                  </div>
+             </div>
+
+             <a href="/work.html"><img src="work-gallery/more-button.png" id="center-button"></a>
+
+             <img src="work-gallery/Heroine_Moving.gif" alt="Little decor" id="work-decor">
+         </div>
+
+    <!-- Gallery Card -->
+
+   <div class="carousel" id="gallery">
+    <button id="prev">⟨</button>
+
+     <div class="gallery-grid">
+       <h2 id="gallery-title">Gallery</h2>
+       
+         <h3 id="quote1">What is mortal is time <img src="assets/clock.gif" id="clock-gif"></h3>
+            <h3 id="quote2">
+               <img src="assets/Heroine_Wedding.gif" id="heroine-gif">
+               <img src="assets/MC_Wedding.gif" id="mc-gif">
+                  Memories are eternal
+            </h3>
+
+
+        <div class="card">
+            <img id="card-image" src="/gallery/main-card-1.jpg">
+            
+            <p id="card-desc">Mandhala Chaanakya - First Meet</p>
+        </div> 
+        <div class="date-container">
+             <p id="card-date">30 Juli 2024</p>
+                   <section id="gallery-section">
+         <a href="/gallery.html"><img src="assets/gallery.png" id="center-button"></a>
+      </section>
+        </div>
+     </div>
+     
+
+     <button id="next">⟩</button>
+   </div>
+
+
+
+      <!-- Contact Card-->
+      <h3 id="contact-title" >Connect with me</h3>
+       <div class="contact-container" id="contact">
+                  <a href="https://wwww.instagram.com/r.ilmany"><img src="assets/instagram.png" alt="Instagram logo" class="contact-logo"><a>
+                  <a href="https://id.linkedin.com/in/ahmad-rafif-ilmany-0552ba31a"><img src="assets/linkedin.png" alt="Linkedin logo" class="contact-logo"></a>
+                  <a href="https://github.com/viPipar"><img src="assets/github.png" alt="Github logo" class="contact-logo"></a>
+       </div>
+   
+ <script src="index-script.js"></script>
+</body>
+</html>

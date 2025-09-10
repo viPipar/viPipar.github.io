@@ -1,0 +1,81 @@
+body {
+    background-color: #222;
+    color: #E0E0E0;
+    height: 100%;
+    font-family: "Geologica";
+}
+
+/* General */
+h2 {
+    text-align: center;
+}
+
+/* Work Section */
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.work-grid {
+  padding: 24px;                       
+  border-radius: 16px;                  
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+  max-width: 900px;
+  margin: 50px auto;     
+}
+
+#game-dev-title {
+  position: absolute;
+  top: 0%;
+  font-size: 30px;
+   background: linear-gradient(90deg, #c71616 0%, #ffc800 90%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+          color: transparent;
+}
+
+.card-image {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+   transition: transform 0.8s ease, filter 0.4s ease;
+    border-radius: 30px ;
+    filter: grayscale(100%);
+}
+
+.card-image:hover {
+    filter: grayscale(0%);
+}
+
+.game-dbu-card {
+    transition: transform 0.8s ease;
+}
+
+.game-catas-card {
+    transition: transform 0.8s ease;
+}
+
+h4 {
+     background: linear-gradient(90deg, #c77416 0%, #ff1e00 90%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+          color: transparent;
+}
+
+strong {
+  background: linear-gradient(90deg, #16c777 0%, #fafafa 90%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+          color: transparent;
+}
+
+a {
+  text-decoration: none;
+  color: #16c777;
+}
